@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import '../home/home_screen.dart';
-import 'register_screen.dart';
+import 'register_screen_new.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
